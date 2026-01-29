@@ -1,0 +1,65 @@
+name: generated_solar_system
+description: "The solar system using planet generator."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  three_js_webgl_renderer: ^0.0.1
+  three_js_math: ^0.3.0
+  three_js_controls: ^0.3.0
+  three_js_core: ^0.3.0
+  three_js_core_loaders: ^0.3.0
+  three_js_geometry: ^0.3.0
+  three_js_simple_loaders: ^0.3.0
+  css:
+    git:
+      url: https://github.com/Knightro63/css.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+dependency_overrides:
+  permission_handler_apple:
+    git:
+      url: https://github.com/alex-melnyk/flutter-permission-handler.git 
+      path: permission_handler_apple
+  file_picker: ^10.1.9
+  three_js_objects:
+    path: ../three_js/packages/three_js_objects
+  three_js_math:
+    path: ../three_js/packages/three_js_math
+  three_js_core:
+    path: ../three_js/packages/three_js_core
+  flutter_angle:
+    path: ../flutter_angle/flutter_angle
+  three_js_controls:
+    path: ../three_js/packages/three_js_controls
+  three_js_core_loaders:
+    path: ../three_js/packages/three_js_core_loaders
+  three_js_geometry:
+    path: ../three_js/packages/three_js_geometry
+  three_js_webgl_renderer:
+    path: ../three_js/packages/three_js_webgl_renderer
+  three_js_curves:
+    path: ../three_js/packages/three_js_curves
+  three_js_sensors:
+    path: ../three_js/packages/three_js_sensors
+  three_js_helpers:
+    path: ../three_js/packages/three_js_helpers
+  three_js_animations:
+    path: ../three_js/packages/three_js_animations
+  three_js_simple_loaders:
+    path: ../three_js/packages/three_js_simple_loaders
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
