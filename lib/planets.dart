@@ -1,5 +1,6 @@
 Map<String,dynamic> sun = {
   "planet":{
+    "name": "Sun",
     "type": 4, 
     "radius": 25.0 * 3,
     "amplitude": 3.5,
@@ -14,7 +15,7 @@ Map<String,dynamic> sun = {
     "diffuseIntensity": 0.0,
     "specularIntensity": 0.0,
     "shininess": 0.0,
-    "lightDirection": [0.0, 0.0, 0.0],
+    "lightDirection": <double>[0.0, 0.0, 0.0],
     "lightColor": 0xffffff,
     "bumpStrength": 0.0,
     "bumpOffset": 0.0,
@@ -43,8 +44,26 @@ Map<String,dynamic> sun = {
     "scale": 12.0,
     "color": 0xffcc00,
     "speed": 0.01,
-    "lightDirection": <double>[0,1,0]
+    "lightDirection": <double>[0,0,0]
   },
+  'satelites': [{
+    'asteroidBelt':{
+      'name': "Asteroid Belt",
+      'distance': 525.0,
+      'count': 2000,
+      'horizontalVariation': 50.0,
+      'minScale': 0.5,
+      'maxScale': 3.0,
+      'verticalVariation': 50.0,
+      'color': 0x8b4513,
+      'speed': 0.225,
+    },
+    'location': {
+      'distance': 525.0,
+      'rotation': 0.0,
+      'speed': 0.225,
+    }
+  }],
   'location': {
     'distance': 0.0,
     'rotation': -0.6,
@@ -54,6 +73,7 @@ Map<String,dynamic> sun = {
 
 Map<String,dynamic> mercury = {
   "planet":{
+    "name": "Mercury",
     "type": 1,
     "radius": 2.44 * 3,
     "amplitude": 0.8,
@@ -95,6 +115,7 @@ Map<String,dynamic> mercury = {
 
 Map<String,dynamic> venus = {
   "planet":{
+    "name": "Venus",
     "type": 1,
     "radius": 6.05 * 3,
     "amplitude": 0.5,
@@ -149,6 +170,7 @@ Map<String,dynamic> venus = {
 
 Map<String,dynamic> earth = {
   "planet":{
+    "name": "Earth",
     "type": 2,
     "radius": 6.37*3,
     "amplitude": 1.19,
@@ -202,6 +224,7 @@ Map<String,dynamic> earth = {
   'satelites':[
     {
       "planet":{
+        "name": "Moon",
         "type": 1,
         "radius": 5.19,
         "amplitude": 1.4,
@@ -246,6 +269,7 @@ Map<String,dynamic> earth = {
 
 Map<String,dynamic> mars = {
   "planet":{
+    "name": "Mars",
     "type": 1,
     "radius": 3.39 * 3,
     "amplitude": 1.3,
@@ -300,6 +324,7 @@ Map<String,dynamic> mars = {
 
 Map<String,dynamic> jupiter = {
   "planet":{
+    "name": "Jupiter",
     "type": 3,
     "radius": 12.0 * 3,
     "amplitude": 0.15,
@@ -354,6 +379,7 @@ Map<String,dynamic> jupiter = {
 
 Map<String,dynamic> saturn = {
   "planet":{
+    "name": "Saturn",
     "type": 3,
     "radius": 30.0,
     "amplitude": 0.15,
@@ -408,6 +434,7 @@ Map<String,dynamic> saturn = {
 
 Map<String,dynamic> uranus = {
   "planet":{
+    "name": "Uranus",
     "type": 3,
     "radius": 25.36,
     "amplitude": 0.12,
@@ -462,6 +489,7 @@ Map<String,dynamic> uranus = {
 
 Map<String,dynamic> neptune = {
   "planet":{
+    "name": "Neptune",
     "type": 3,
     "radius": 8.0 * 3,
     "amplitude": 0.1,
@@ -516,6 +544,7 @@ Map<String,dynamic> neptune = {
 
 Map<String,dynamic> pluto = {
   "planet":{
+    "name": "Pluto",
     "type": 1,
     "radius": 3.57,
     "amplitude": 0.8,
